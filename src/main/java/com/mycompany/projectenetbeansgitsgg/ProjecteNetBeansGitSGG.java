@@ -11,6 +11,6 @@ package com.mycompany.projectenetbeansgitsgg;
 public class ProjecteNetBeansGitSGG {
 
     public static void main(String[] args) {
-        System.out.println("Cambio hecho en la rama developGomez");
+        System.out.println("Texto escrito en developGomez ");
     }
 }
