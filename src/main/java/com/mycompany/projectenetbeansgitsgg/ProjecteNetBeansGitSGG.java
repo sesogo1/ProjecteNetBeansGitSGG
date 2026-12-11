@@ -12,5 +12,6 @@ public class ProjecteNetBeansGitSGG {
 
     public static void main(String[] args) {
         System.out.println("Texto escrito en main");
+        System.out.println("Texto escrito en developGomez ");
     }
 }
